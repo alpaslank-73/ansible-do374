@@ -1,4 +1,4 @@
-- name: play for creating /mydir
+- name: play1 for creating /mydir
   hosts: servera, serverb
   gather_facts: no
   tasks:
@@ -17,6 +17,11 @@
   - 50%
   - 100%
   tasks:
+  - debug:
+      #msg:  "{{ ansible_play_hosts }} - {{ ansible_play_batch }}"
+      msg:  "Bu batch'teki hostlar ==> {{ ansible_play_batch }}"
+    run_once: true
+
   - name: fail edecek task
     copy:
       content: "Selam \n"
