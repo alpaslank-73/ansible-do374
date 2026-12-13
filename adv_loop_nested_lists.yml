@@ -34,7 +34,7 @@
       #msg: "{{ item }}"
     loop: "{{ users | subelements('authorized') }}"
     loop_control:
-      label: ""
+      label: " "
 
   - copy:
       content: "{{ item | to_nice_yaml }}"
@@ -42,4 +42,4 @@
     loop: "{{ users | subelements('authorized') }}"
     loop_control:
       index_var: my_idx
-      label: ""
+      label: " "

@@ -18,5 +18,4 @@
       #msg: "{{ item }}"
     loop: "{{ users | dict2items }}"
     loop_control:
-      label: ""
-
+      label: " "

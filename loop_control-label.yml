@@ -6,3 +6,5 @@
      with_dict: '{{ansible_device_links}}'
 #     loop_control:
 #       label: '{{item.key}}'
+#
+# Dikkat! label:"" artık yemiyor; label: " " yani bir boşluk gerekiyor mesaj miktarını azaltmak için!
