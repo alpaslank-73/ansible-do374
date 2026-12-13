@@ -3,6 +3,8 @@
   tasks:
   - debug:
       msg: "{{ item }}"
-    with_lines: 
-    - cat files/file1
-    - cat files/file2
+    #with_lines: 
+    #- cat files/file1
+    #- cat files/file2
+    loop: "{{ query('ansible.builtin.lines', 'cat files/file1', 'cat files/file2') }}"
+
