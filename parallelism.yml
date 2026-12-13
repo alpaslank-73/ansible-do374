@@ -1,3 +1,4 @@
+# All hosts wait for serverb until they being running debug task
 - hosts: all
   gather_facts: false
   vars:
