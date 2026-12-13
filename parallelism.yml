@@ -1,0 +1,16 @@
+- hosts: all
+  gather_facts: false
+  vars:
+    seconds: 5
+  tasks:
+  - name: Set seconds to 60 for serverb
+    set_fact:
+      seconds: 60
+    when: inventory_hostname == 'serverb'
+
+  - name: sleep task
+    command: sleep {{ seconds }}
+
+  - name: Debug task which shows inventory_hostname
+    debug: 
+      msg: inventory_hostname
