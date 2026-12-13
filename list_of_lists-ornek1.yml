@@ -17,10 +17,10 @@
   tasks:
   - debug: 
       var: item
-    with_items: "{{ list_of_lists }}"     # 6 kere doner
+    with_items: "{{ list_of_lists }}"     # 5 kere doner
 
   - debug:
       var: item
-    #loop: "{{ list_of_lists | flatten(levels=1) }}"  # 6 kere doner
+    #loop: "{{ list_of_lists | flatten(levels=1) }}"  # 5 kere doner
     loop: "{{ list_of_lists }}"  # 3 kere doner
 
