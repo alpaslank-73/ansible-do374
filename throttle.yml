@@ -1,0 +1,16 @@
+- name: Throttle demo
+  hosts: all
+  gather_facts: false
+
+  tasks:
+    - name: First task without throttle
+      debug:
+        var: inventory_hostname
+      
+    - name: Wait 10 seconds 
+      command: sleep 10
+      throttle: 2
+
+    - name: Debug task
+      debug:
+        msg: "{{ inventory_hostname }} complete"
