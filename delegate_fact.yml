@@ -8,7 +8,7 @@
       delegate_to: servera
       delegate_facts: true
 
-    - name: Display the facts from demo.lab.example.com
+    - name: Display the facts from servera
       ansible.builtin.debug:
         msg: "{{ hostvars['servera']['myfact'] }}"
 
